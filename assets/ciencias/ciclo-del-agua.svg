@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" font-family="Nunito,Segoe UI,Arial,sans-serif" font-weight="700">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd8ff"/><stop offset="1" stop-color="#e6f7ff"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#s)"/>
+<circle cx="38" cy="36" r="18" fill="#ffd34d"/>
+<path d="M38 8v8M38 56v8M10 36h8M58 36h8M18 16l6 6M52 50l6 6M58 16l-6 6M18 56l6-6" stroke="#ffd34d" stroke-width="3" stroke-linecap="round"/>
+<rect y="180" width="300" height="20" fill="#a8d08d"/>
+<path d="M150 200L228 62 300 200Z" fill="#7fb069"/>
+<path d="M228 62l-16 26 10-6 6 8 6-8 10 6z" fill="#fff"/>
+<rect y="150" width="120" height="50" fill="#4aa8e0"/>
+<path d="M0 150q15-8 30 0t30 0t30 0t30 0" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M214 100C200 140 170 170 120 176" fill="none" stroke="#4aa8e0" stroke-width="7" stroke-linecap="round"/>
+<g fill="#e8663d"><path d="M40 104l5-9 5 9z"/><path d="M70 98l5-9 5 9z"/><path d="M95 106l5-9 5 9z"/></g>
+<path d="M45 142V108M75 142V102M100 142V110" stroke="#e8663d" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+<g fill="#fff"><ellipse cx="140" cy="44" rx="30" ry="14"/><ellipse cx="124" cy="50" rx="18" ry="11"/><ellipse cx="158" cy="50" rx="20" ry="11"/></g>
+<g fill="#d3dbe3"><ellipse cx="236" cy="38" rx="28" ry="13"/><ellipse cx="222" cy="44" rx="16" ry="10"/><ellipse cx="252" cy="44" rx="17" ry="10"/></g>
+<path d="M222 62l-4 12M236 64l-4 12M250 62l-4 12" stroke="#2f7fcf" stroke-width="3" stroke-linecap="round"/>
+<g font-size="10" fill="#1b4a6b"><text x="104" y="22">2. Condensación</text><text x="203" y="22">3. Precipitación</text><text x="104" y="118">4. Escurrimiento</text></g>
+<text x="6" y="176" font-size="10" fill="#fff">1. Evaporación</text>
+</svg>
