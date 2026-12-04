@@ -1,0 +1,50 @@
+MI RUTA DE SABERES: LAS AVENTURAS DE GOTA
+
+Abre index.html para entrar al mapa principal. El mapa aparece una sola vez, como portada.
+Las pantallas de bienvenida y las estaciones no repiten las imágenes de referencia.
+Cada pantalla tiene su propio archivo HTML y comparte la barra superior, el progreso y la navegación.
+
+MEJORAS DE ESTA VERSION
+- El avance comienza en 0% y se conserva al regresar al mapa. Se guarda en el almacenamiento local del navegador.
+- La barra de progreso del mapa se actualiza al avanzar por las pantallas y conserva el mayor avance alcanzado.
+- La opción "Tomar un descanso" está disponible en el mapa y en las pantallas de actividades.
+- La pausa permite respirar, tomar agua, descansar la vista y retomar la actividad o volver al mapa.
+- En Lengua, la clasificación de sustantivos y verbos pregunta por cada palabra y organiza las respuestas en dos bandejas visuales.
+- El cuento de Gota se presenta en párrafos amplios, con controles para escucharlo, aumentar la letra y ver cuatro escenas resumidas.
+
+Estructura: inicio/, matematicas/, lengua/, ciencias/, cierre/, css/, js/, assets/.
+Mantén todas las carpetas juntas para que funcionen los enlaces y las imágenes.
+El certificado PDF se encuentra en assets/Certificado_Elif_Mi_Ruta_de_Saberes.pdf.
+
+CORRECCIONES (versión logros progresivos)
+- La barra de progreso empieza en 0% y sube solo al completar cada uno de los 15 juegos; se conserva al volver al mapa o retroceder.
+- Las insignias se desbloquean al completar los 5 juegos de cada ruta, aunque Elif vuelva al mapa antes de ver la pantalla final, y no se vuelven a bloquear.
+- El certificado se habilita al completar las tres rutas y se descarga desde el navegador (js/certificado.js lleva una copia del PDF, así funciona también al abrir la carpeta sin servidor).
+- Al terminar cada ruta suena una melodía de celebración.
+- El sonido de celebración es assets/tada-fanfare.mp3 (si no carga, suena una melodía de respaldo). Al terminar una ruta, Gota invita a volver al mapa para elegir la siguiente; el mapa también lo recuerda.
+- El avance ahora se guarda de tres formas (almacenamiento del navegador, nombre de la pestaña y enlaces entre pantallas), así que se conserva aunque el navegador bloquee el almacenamiento al abrir la carpeta directamente.
+- Al terminar una ruta aparece la felicitación con un solo botón: Volver al mapa. El botón Audio repite el sonido y la felicitación.
+- Ciencias, Juego 5 (Explícale a Gota): ahora cada forma de explicar es una actividad real. 'Toco la etapa que falta' tiene 3 rondas, 'Armo el rompecabezas del ciclo' usa el dibujo assets/ciencias/ciclo-del-agua.svg (6 piezas, tocar o arrastrar) y 'Se lo cuento con mi voz' se completa con el botón 'Ya se lo conté a Gota'. El juego cuenta como terminado solo al completar una de las tres.
+
+VOZ DE GOTA (versión con audios grabados)
+- Todas las instrucciones, las pistas y el cuento se pueden escuchar con una voz neuronal natural en lugar de la voz robótica del navegador.
+- Los audios van en assets/audio/ (48 archivos .mp3). La lista de textos está en herramientas/guion-de-audios.csv.
+- Para generarlos: instala Python, ejecuta "pip install edge-tts" y luego "python herramientas/generar_audios.py". Tarda 1 o 2 minutos y necesita internet solo esa vez.
+- Si un audio no existe, la app usa automáticamente la voz del navegador (ahora elige la mejor voz en español disponible).
+- Las pistas tienen ahora el botón "Escuchar la pista".
+
+USO SIN INTERNET (SOLO COMO APLICACION)
+- El recurso se distribuye unicamente como aplicacion instalable. Ya no hay descarga de .zip.
+- Paso unico, con internet: abre el enlace publicado (https) en Chrome o Edge (Android y computador) o en Safari (iPhone y iPad) y toca "Instalar la aplicacion" en el mapa.
+- Cuando termina de guardarse, el mapa muestra "Todo quedo guardado en este dispositivo". Desde ese momento la aplicacion se abre desde la pantalla de inicio y funciona sin conexion: pantallas, imagenes, juegos, sonidos, tipografia, avance y certificado.
+- El avance se guarda en el propio dispositivo.
+- Si el navegador no muestra la ventana de instalacion, el boton explica los pasos para Android, iPhone y computador.
+- Archivos de la aplicacion: manifest.webmanifest (datos de la app), sw.js (guarda todo para usar sin internet) y assets/icono-192.png / icono-512.png.
+- Si cambias archivos o agregas audios: ejecuta herramientas/actualizar_sw.py y sube VERSION en sw.js (v2 -> v3) para que los dispositivos se actualicen.
+- La voz de Gota usa los audios de assets/audio/ si existen; si no, la voz del navegador (sin internet funciona solo si el dispositivo tiene una voz en espanol instalada).
+- El codigo esta formateado (una instruccion por linea) para que sea facil de leer.
+
+BOTON DESCARGAR LA APLICACION (version 3)
+- El mapa tiene el boton "Descargar la aplicacion". En Chrome y Edge (Android y computador) un solo toque abre la instalacion de una vez; si el navegador aun se esta preparando, el boton espera unos segundos e instala solo.
+- En iPhone y iPad Apple no permite instalar con un toque: el boton muestra una ventana grande con los 4 pasos (Compartir > Anadir a pantalla de inicio).
+- Debe abrirse desde el enlace publicado (https). Abierto como carpeta (file://) no se puede instalar.
